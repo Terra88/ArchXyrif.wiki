@@ -43,7 +43,7 @@ https://archlinux.org/download/
 
 How to use the actual installer after booting up:
 -------------------------------------------
-1.Install git
+1.Install git:
 Pacman -Sy git ->
 2.Use git clone:
 git clone https://GitHub.com/terra88/archxyrif
