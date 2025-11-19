@@ -32,12 +32,14 @@ Use with caution.
 
 How to Use ArchXyrif
 --------------------
-1. Create a Bootable USB
+1. loadkeys fi or en etc. depending your keyboard language/layout. 
 
-2. Use Balena Etcher or another tool to flash the latest Arch Linux ISO on a USB drive:
+2. Create a Bootable USB
+
+3. Use Balena Etcher or another tool to flash the latest Arch Linux ISO on a USB drive:
 https://archlinux.org/download/
 
-3. Change your bootable device priority on USB, launch the Arch Linux Installation media. Make sure you are connecter to the internet.
+4. Change your bootable device priority on USB, launch the Arch Linux Installation media. Make sure you are connecter to the internet.
 
 How to use the actual installer after booting up:
 -------------------------------------------
