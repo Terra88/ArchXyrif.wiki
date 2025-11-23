@@ -192,3 +192,22 @@ Improved display manager auto-selection
 Extra package installation for Hyprland + SDDM
 
 More features coming soon (server profiles, etc.)
+
+Version 1.5 - Release!!!
+
+Did Major fixes to the archxyrif - automated install script. Everything has been tested twice on both Bios and Uefi machine, at the same time with 0 errors!!! And every install booted up on both sides, even the encrypted ones.
+
+-Fixes:
+Created virtual machines for both on UEFI and BIOS side, and ran through the Quick Partition, Custom Partition and LV/Luks Partition / Format paths, and made sure that they all work correctly, and that the script actually delivers what it promises.
+
+-Had to do some major changes with, how the Grub installation works, so that Bios and UEFI support can both co-exist in the same script, but everything is installing correctly now.
+
+-Changed how the quick_format partition and format works, and fixed a bug where /home was left unallocated if the user chose to select "Press enter to use remaining space as /home directory" without actually setting home partition size manually.
+
+-Custom partition works as before, Everything is set manually, usermalfunction can always occur, but the script itself should work as intended.
+
+-Luks and lv path both working for Bios and UEFI, without issues.
+
+-So no more "Grub rescue" for Bios, no matter what path you choose to partition/format with and correct layout/functions for partition/format & creating GRUB.
+
+-Other than that cleaned the script quite a bit. CHEERS!!!! Enjoy!!
